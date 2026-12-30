@@ -1,0 +1,21 @@
+exclude = [
+    ".mypy_cache",
+    ".pytest_cache",
+    ".ruff_cache",
+    ".venv",
+]
+
+line-length = 88
+indent-width = 4
+
+target-version = "py314"
+
+[lint]
+select = ["ALL"]
+ignore = [
+    "S101",
+    "T201", # temporary, before setting up proper logs
+    "D",
+    "ARG002", # usage of interfaces make it difficult to adhere to.
+    "CPY001",
+]
